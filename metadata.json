@@ -1,0 +1,6 @@
+{
+  "name": "CertForge AI",
+  "description": "AI-powered Certification Prep & Mock Exam Platform for AWS, GCP, CNCF, HashiCorp & GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
